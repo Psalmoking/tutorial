@@ -1,0 +1,41 @@
+#! /usr/bin/vvp
+:ivl_version "12.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/system.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/va_math.vpi";
+S_0x6418a2bc24f0 .scope module, "binTo8Seg" "binTo8Seg" 2 1;
+ .timescale 0 0;
+L_0x6418a2c0c4a0/d .functor NAND 1, v0x6418a2c0bc90_0, L_0x6418a2c0c5e0, C4<1>, C4<1>;
+L_0x6418a2c0c4a0 .delay 1 (1,1,1) L_0x6418a2c0c4a0/d;
+L_0x6418a2c0c5e0 .functor NOT 1, v0x6418a2c0bd30_0, C4<0>, C4<0>, C4<0>;
+L_0x6418a2c0c6a0/d .functor NAND 1, v0x6418a2bc2680_0, v0x6418a2c0bbd0_0, C4<1>, C4<1>;
+L_0x6418a2c0c6a0 .delay 1 (1,1,1) L_0x6418a2c0c6a0/d;
+L_0x6418a2c0c840/d .functor NAND 1, L_0x6418a2c0ca10, L_0x6418a2c0cb20, C4<1>, C4<1>;
+L_0x6418a2c0c840 .delay 1 (1,1,1) L_0x6418a2c0c840/d;
+L_0x6418a2c0ca10 .functor NOT 1, v0x6418a2c0bbd0_0, C4<0>, C4<0>, C4<0>;
+L_0x6418a2c0cb20 .functor NOT 1, v0x6418a2c0bd30_0, C4<0>, C4<0>, C4<0>;
+L_0x6418a2c0cc70/d .functor NAND 1, v0x6418a2bc2680_0, v0x6418a2c0bc90_0, C4<1>, C4<1>;
+L_0x6418a2c0cc70 .delay 1 (1,1,1) L_0x6418a2c0cc70/d;
+L_0x6418a2c0ce20/d .functor NAND 1, L_0x6418a2c0c4a0, L_0x6418a2c0c6a0, L_0x6418a2c0c840, L_0x6418a2c0cc70;
+L_0x6418a2c0ce20 .delay 1 (1,1,1) L_0x6418a2c0ce20/d;
+v0x6418a2bc2680_0 .var "A", 0 0;
+v0x6418a2c0bbd0_0 .var "B", 0 0;
+v0x6418a2c0bc90_0 .var "C", 0 0;
+v0x6418a2c0bd30_0 .var "D", 0 0;
+v0x6418a2c0bdf0_0 .net *"_ivl_0", 0 0, L_0x6418a2c0c5e0;  1 drivers
+v0x6418a2c0bf20_0 .net *"_ivl_2", 0 0, L_0x6418a2c0ca10;  1 drivers
+v0x6418a2c0c000_0 .net *"_ivl_4", 0 0, L_0x6418a2c0cb20;  1 drivers
+v0x6418a2c0c0e0_0 .net "eSeg", 0 0, L_0x6418a2c0ce20;  1 drivers
+v0x6418a2c0c1a0_0 .net "p1", 0 0, L_0x6418a2c0c4a0;  1 drivers
+v0x6418a2c0c260_0 .net "p2", 0 0, L_0x6418a2c0c6a0;  1 drivers
+v0x6418a2c0c320_0 .net "p3", 0 0, L_0x6418a2c0c840;  1 drivers
+v0x6418a2c0c3e0_0 .net "p4", 0 0, L_0x6418a2c0cc70;  1 drivers
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "binTo8Seg.v";
